@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+/* Chrome extension alap reset */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* opcionális UX finomítás */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
